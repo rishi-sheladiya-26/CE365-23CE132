@@ -63,7 +63,7 @@ int main() {
 
         if (symbolIndex == -1) {
             cout << "Invalid String\n";
-            cout << "Made by Aaryan Chavda - 23CE132\n";
+            cout << "Made by- 23CE132\n";
             return 0;
         }
 
@@ -83,6 +83,6 @@ int main() {
     else
         cout << "Invalid String\n";
 
-    cout << "Made by Aaryan Chavda - 23CE132\n";
+    cout << "Made by - 23CE132\n";
     return 0;
 }
